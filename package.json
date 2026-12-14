@@ -1,0 +1,39 @@
+{
+  "name": "lecode",
+  "version": "1.0.0",
+  "private": true,
+  "description": "LeCode - Learn Code. Belajar coding lewat kuis, tantangan kode, game 2D, dan roadmap.",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@sanity/client": "^8.11.0",
+    "@sanity/vision": "^6.23.0",
+    "@xterm/addon-fit": "^0.10.0",
+    "@xterm/xterm": "^5.5.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.544.0",
+    "next": "16.4.6",
+    "next-sanity": "^13.4.0",
+    "next-themes": "^0.4.6",
+    "phaser": "^3.90.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "sanity": "^6.23.0",
+    "styled-components": "^6.1.19",
+    "tailwind-merge": "^3.3.1",
+    "xlsx": "^0.18.5"
+  },
+  "devDependencies": {
+    "@types/node": "^22.15.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "autoprefixer": "^10.4.21",
+    "postcss": "^8.5.6",
+    "tailwindcss": "^3.4.17",
+    "typescript": "^5.9.2"
+  }
+}
